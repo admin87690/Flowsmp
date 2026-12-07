@@ -1,0 +1,7 @@
+# Install the Pterodactyl node.js version in any vps !
+
+git clone https://github.com/JishnuTheGamer/ptero-js
+cd ptero-js
+bash install.sh 
+
+Made by Jishnu
